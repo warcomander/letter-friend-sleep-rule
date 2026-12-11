@@ -17,8 +17,10 @@ explainer.
 
 import os
 
-# One scene, one lesson, one quiet promise at the end. Paragraphs stay
-# separate so the blank lines between them are visible in the source.
+# One scene (lunch, phone face-down), one lesson (the sleep rule), one
+# quiet promise at the end (Sunday, no lecture, friendship either way).
+# Paragraphs stay separate so the blank lines between them are visible
+# in the source, exactly as the reader will see them.
 PARAGRAPHS = [
     "Dear Dimas,",
     "At lunch you kept your phone face-down and said you were fine. "
